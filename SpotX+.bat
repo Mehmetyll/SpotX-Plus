@@ -6,7 +6,6 @@
 ::  Usage: Double-click this file or run from command prompt.
 ::  
 ::  To customize, add parameters after -ExecutionPolicy Bypass:
-::    -NoPodcastFilter   : Keep podcasts on homepage
 ::    -NoUpdateBlock     : Don't block Spotify updates
 ::    -LaunchAfter       : Auto-launch Spotify after patching
 ::    -SkipInstall       : Only patch, don't download Spotify

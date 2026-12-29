@@ -35,17 +35,24 @@ iwr https://raw.githubusercontent.com/Mehmetyll/SpotX-Plus/main/SpotX+.ps1 -UseB
 
 Or download and double-click `SpotX+.bat` from the latest release.
 
+> [!IMPORTANT]
+> **Spotify itself is downloaded from SpotX's download server** (`loadspot.amd64fox1.workers.dev`), not from spotify.com. SpotX+ does not run that server.
+>
+> - SpotX+ checks the digital signature of the file and only runs it if it was signed by **Spotify AB**. Anything else is deleted without being run.
+> - If the download fails, the problem is most likely on that server. SpotX+ tries 3 times and then stops; please try again later.
+> - Reinstalling replaces Spotify's `Apps` folder, so Spicetify themes and extensions have to be applied again.
+
 ---
 
 ## ✨ Features
 
 - 🚫 **Blocks all Audio, Video, and Banner Ads** inside the Spotify desktop client.
 - 🔒 **Zero Telemetry & Tracking** — Completely removes third-party background reporting scripts present in legacy patchers (`checkVersion.js`).
-- 🎙️ **Podcast & Audiobook Filtering** — Cleans up the home tab by hiding podcasts and audiobooks (optional).
 - 🔄 **Auto-Update Blocking** — Prevents Spotify from silently auto-updating and breaking your patches.
 - ⚡ **Single-Command & Zero Hassle** — Runs completely automated without requiring manual Y/N user prompts.
 - 🏬 **Automatic MS Store Spotify Removal** — Auto-detects and replaces unsupported Microsoft Store Spotify versions with the official desktop edition.
-- 🛠️ **Experiment Flag Customization** — Automatically force-disables upsell pop-ups, fraud signals, and in-app purchase prompts.
+- 🧹 **Cleaner Interface** — Hides the home page ad banner and the "Upgrade to Premium" menu item.
+- 🔏 **Verified Installer** — Spotify is only installed if the downloaded file is signed by Spotify AB.
 
 ---
 
@@ -56,8 +63,9 @@ SpotX+ was built following a deep reverse-engineering audit of legacy Spotify pa
 | Area | Status | Description |
 |---|---|---|
 | **Malware / Malware Scanning** | ✅ **Clean** | No packed binaries, no obfuscation, no trojans. 100% open-source PowerShell & JS. |
-| **Telemetry / Tracking** | 🔒 **Disabled** | 0 analytics or tracking endpoints contacted. No data is sent to external servers. |
-| **Remote Code Execution** | ✅ **Safe** | Self-contained single script. No runtime `iex` fetches of external language files. |
+| **Telemetry / Tracking** | 🔒 **Disabled** | SpotX+ contains no analytics or tracking and does not collect or send any data about you. |
+| **Script & Patches** | ✅ **This repository only** | The script, `patches.json` and `versions.json` are loaded only from this repository. |
+| **Spotify Installer** | 🔏 **Signature checked** | Downloaded from SpotX's server and only run if signed by Spotify AB. |
 | **Windows Defender** | ✅ **Untouched** | Does not alter OS security settings or force Windows Defender exclusions. |
 
 ---
@@ -69,9 +77,6 @@ You can pass parameters to `SpotX+.ps1` for custom behavior:
 ```powershell
 # Patch and automatically launch Spotify when finished:
 .\SpotX+.ps1 -LaunchAfter
-
-# Keep podcasts and audiobooks on the homepage:
-.\SpotX+.ps1 -NoPodcastFilter
 
 # Allow Spotify to auto-update normally:
 .\SpotX+.ps1 -NoUpdateBlock
@@ -106,3 +111,5 @@ SpotX+/
 ## 📄 License
 
 Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
+
+The patch engine and patch definitions come from [SpotX](https://github.com/SpotX-Official/SpotX) by amd64fox (MIT).

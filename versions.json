@@ -1,4 +1,1382 @@
 {
+  "1.3.14.3042": {
+    "fullversion": "1.3.14.3042.gfdd7fef95d9f",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.14.3042.gfdd7fef95d9f-arm64.tbz",
+        "date": "15.12.2026",
+        "size": 183352218
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.14.3042.gfdd7fef95d9f-x86_64.tbz",
+        "date": "15.12.2026",
+        "size": 203521946
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.14.3042.gfdd7fef95d9f-arm64.exe",
+        "date": "15.12.2026",
+        "size": 150890928
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.14.3042.gfdd7fef95d9f-x64.exe",
+        "date": "15.12.2026",
+        "size": 170912416
+      }
+    }
+  },
+  "1.3.14.3027": {
+    "fullversion": "1.3.14.3027.ge920ac9cf39e",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.14.3027.ge920ac9cf39e-arm64.tbz",
+        "date": "13.12.2026",
+        "size": 183274439
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.14.3027.ge920ac9cf39e-x86_64.tbz",
+        "date": "13.12.2026",
+        "size": 203525093
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.14.3027.ge920ac9cf39e-arm64.exe",
+        "date": "13.12.2026",
+        "size": 150924640
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.14.3027.ge920ac9cf39e-x64.exe",
+        "date": "13.12.2026",
+        "size": 170774584
+      }
+    }
+  },
+  "1.3.14.3023": {
+    "fullversion": "1.3.14.3023.gf33a674ba89d",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.14.3023.gf33a674ba89d-arm64.tbz",
+        "date": "11.12.2026",
+        "size": 183278595
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.14.3023.gf33a674ba89d-x86_64.tbz",
+        "date": "11.12.2026",
+        "size": 203456256
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.14.3023.gf33a674ba89d-arm64.exe",
+        "date": "11.12.2026",
+        "size": 150935768
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.14.3023.gf33a674ba89d-x64.exe",
+        "date": "11.12.2026",
+        "size": 170903312
+      }
+    }
+  },
+  "1.3.13.2972": {
+    "fullversion": "1.3.13.2972.g6a2b09afd11e",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.13.2972.g6a2b09afd11e-arm64.tbz",
+        "date": "04.12.2026",
+        "size": 178485606
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.13.2972.g6a2b09afd11e-x86_64.tbz",
+        "date": "04.12.2026",
+        "size": 197392785
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.13.2972.g6a2b09afd11e-arm64.exe",
+        "date": "04.12.2026",
+        "size": 148294144
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.13.2972.g6a2b09afd11e-x64.exe",
+        "date": "04.12.2026",
+        "size": 165890096
+      }
+    }
+  },
+  "1.3.13.2971": {
+    "fullversion": "1.3.13.2971.g9513519603e5",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.13.2971.g9513519603e5-arm64.tbz",
+        "date": "04.12.2026",
+        "size": 178468372
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.13.2971.g9513519603e5-x86_64.tbz",
+        "date": "04.12.2026",
+        "size": 197036933
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.13.2971.g9513519603e5-arm64.exe",
+        "date": "04.12.2026",
+        "size": 148277544
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.13.2971.g9513519603e5-x64.exe",
+        "date": "04.12.2026",
+        "size": 165806048
+      }
+    }
+  },
+  "1.3.12.2781": {
+    "fullversion": "1.3.12.2781.g1dd5c2566d12",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.12.2781.g1dd5c2566d12-arm64.tbz",
+        "date": "30.11.2026",
+        "size": 178398272
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.12.2781.g1dd5c2566d12-x86_64.tbz",
+        "date": "30.11.2026",
+        "size": 197119949
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.12.2781.g1dd5c2566d12-arm64.exe",
+        "date": "30.11.2026",
+        "size": 146570560
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.12.2781.g1dd5c2566d12-x64.exe",
+        "date": "30.11.2026",
+        "size": 163969552
+      }
+    },
+    "linux": {
+      "amd64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-client_1.3.12.2781.g1dd5c2566d12_amd64.deb",
+        "date": "08.12.2026",
+        "size": 190234584
+      }
+    }
+  },
+  "1.3.12.2778": {
+    "fullversion": "1.3.12.2778.g3410aa379d36",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.12.2778.g3410aa379d36-arm64.tbz",
+        "date": "27.11.2026",
+        "size": 178381826
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.12.2778.g3410aa379d36-x86_64.tbz",
+        "date": "27.11.2026",
+        "size": 196895532
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.12.2778.g3410aa379d36-arm64.exe",
+        "date": "27.11.2026",
+        "size": 146633416
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.12.2778.g3410aa379d36-x64.exe",
+        "date": "27.11.2026",
+        "size": 164018088
+      }
+    }
+  },
+  "1.3.11.2657": {
+    "fullversion": "1.3.11.2657.gab535a3f4acc",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.11.2657.gab535a3f4acc-arm64.tbz",
+        "date": "25.11.2026",
+        "size": 176302516
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.11.2657.gab535a3f4acc-x86_64.tbz",
+        "date": "25.11.2026",
+        "size": 194807693
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.11.2657.gab535a3f4acc-arm64.exe",
+        "date": "25.11.2026",
+        "size": 146255600
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.11.2657.gab535a3f4acc-x64.exe",
+        "date": "25.11.2026",
+        "size": 161498592
+      }
+    }
+  },
+  "1.3.11.2652": {
+    "fullversion": "1.3.11.2652.g5b8dffae6282",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.11.2652.g5b8dffae6282-arm64.tbz",
+        "date": "23.11.2026",
+        "size": 176282030
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.11.2652.g5b8dffae6282-x86_64.tbz",
+        "date": "23.11.2026",
+        "size": 194740408
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.11.2652.g5b8dffae6282-arm64.exe",
+        "date": "23.11.2026",
+        "size": 146238592
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.11.2652.g5b8dffae6282-x64.exe",
+        "date": "23.11.2026",
+        "size": 161598024
+      }
+    }
+  },
+  "1.3.11.2645": {
+    "fullversion": "1.3.11.2645.g49893260135a",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.11.2645.g49893260135a-arm64.tbz",
+        "date": "23.11.2026",
+        "size": 176287446
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.11.2645.g49893260135a-x86_64.tbz",
+        "date": "23.11.2026",
+        "size": 194723339
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.11.2645.g49893260135a-arm64.exe",
+        "date": "23.11.2026",
+        "size": 146236872
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.11.2645.g49893260135a-x64.exe",
+        "date": "23.11.2026",
+        "size": 161545640
+      }
+    }
+  },
+  "1.3.11.2644": {
+    "fullversion": "1.3.11.2644.gd0bf9a476565",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.11.2644.gd0bf9a476565-arm64.tbz",
+        "date": "20.11.2026",
+        "size": 176284308
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.11.2644.gd0bf9a476565-x86_64.tbz",
+        "date": "20.11.2026",
+        "size": 194712580
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.11.2644.gd0bf9a476565-arm64.exe",
+        "date": "20.11.2026",
+        "size": 146238856
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.11.2644.gd0bf9a476565-x64.exe",
+        "date": "20.11.2026",
+        "size": 161439728
+      }
+    }
+  },
+  "1.3.11.2638": {
+    "fullversion": "1.3.11.2638.g50771d5305a2",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.11.2638.g50771d5305a2-arm64.tbz",
+        "date": "20.11.2026",
+        "size": 176285871
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.11.2638.g50771d5305a2-x86_64.tbz",
+        "date": "20.11.2026",
+        "size": 194734044
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.11.2638.g50771d5305a2-arm64.exe",
+        "date": "20.11.2026",
+        "size": 146238056
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.11.2638.g50771d5305a2-x64.exe",
+        "date": "20.11.2026",
+        "size": 161571888
+      }
+    }
+  },
+  "1.3.10.2586": {
+    "fullversion": "1.3.10.2586.g81a118a22460",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.10.2586.g81a118a22460-arm64.tbz",
+        "date": "13.11.2026",
+        "size": 175815322
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.10.2586.g81a118a22460-x86_64.tbz",
+        "date": "13.11.2026",
+        "size": 194446926
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.10.2586.g81a118a22460-arm64.exe",
+        "date": "13.11.2026",
+        "size": 146190552
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.10.2586.g81a118a22460-x64.exe",
+        "date": "13.11.2026",
+        "size": 161310152
+      }
+    }
+  },
+  "1.3.10.2581": {
+    "fullversion": "1.3.10.2581.g9dfb8e717fbf",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.10.2581.g9dfb8e717fbf-arm64.tbz",
+        "date": "13.11.2026",
+        "size": 175792667
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.10.2581.g9dfb8e717fbf-x86_64.tbz",
+        "date": "13.11.2026",
+        "size": 194290517
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.10.2581.g9dfb8e717fbf-arm64.exe",
+        "date": "13.11.2026",
+        "size": 146189136
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.10.2581.g9dfb8e717fbf-x64.exe",
+        "date": "13.11.2026",
+        "size": 161307864
+      }
+    }
+  },
+  "1.3.10.2579": {
+    "fullversion": "1.3.10.2579.g45983bcc0c45",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.10.2579.g45983bcc0c45-arm64.tbz",
+        "date": "13.11.2026",
+        "size": 175791605
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.10.2579.g45983bcc0c45-x86_64.tbz",
+        "date": "13.11.2026",
+        "size": 194355443
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.10.2579.g45983bcc0c45-arm64.exe",
+        "date": "13.11.2026",
+        "size": 146180000
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.10.2579.g45983bcc0c45-x64.exe",
+        "date": "13.11.2026",
+        "size": 161292208
+      }
+    }
+  },
+  "1.3.9.2055": {
+    "fullversion": "1.3.9.2055.g806b5b278de8",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.9.2055.g806b5b278de8-arm64.tbz",
+        "date": "10.11.2026",
+        "size": 175708417
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.9.2055.g806b5b278de8-x86_64.tbz",
+        "date": "10.11.2026",
+        "size": 194216565
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.9.2055.g806b5b278de8-arm64.exe",
+        "date": "10.11.2026",
+        "size": 146096408
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.9.2055.g806b5b278de8-x64.exe",
+        "date": "10.11.2026",
+        "size": 161195480
+      }
+    }
+  },
+  "1.3.9.2053": {
+    "fullversion": "1.3.9.2053.g17b31fe42185",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.9.2053.g17b31fe42185-arm64.tbz",
+        "date": "09.11.2026",
+        "size": 175702694
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.9.2053.g17b31fe42185-x86_64.tbz",
+        "date": "09.11.2026",
+        "size": 193911052
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.9.2053.g17b31fe42185-arm64.exe",
+        "date": "09.11.2026",
+        "size": 146087336
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.9.2053.g17b31fe42185-x64.exe",
+        "date": "09.11.2026",
+        "size": 161367272
+      }
+    }
+  },
+  "1.3.9.2039": {
+    "fullversion": "1.3.9.2039.g3a97fc2b6cce",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.9.2039.g3a97fc2b6cce-arm64.tbz",
+        "date": "06.11.2026",
+        "size": 175714704
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.9.2039.g3a97fc2b6cce-x86_64.tbz",
+        "date": "06.11.2026",
+        "size": 194262192
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.9.2039.g3a97fc2b6cce-arm64.exe",
+        "date": "06.11.2026",
+        "size": 146125448
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.9.2039.g3a97fc2b6cce-x64.exe",
+        "date": "06.11.2026",
+        "size": 161405112
+      }
+    }
+  },
+  "1.3.8.620": {
+    "fullversion": "1.3.8.620.g39b276d5d7ac",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.8.620.g39b276d5d7ac-arm64.tbz",
+        "date": "03.11.2026",
+        "size": 172843518
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.8.620.g39b276d5d7ac-x86_64.tbz",
+        "date": "03.11.2026",
+        "size": 190332683
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.8.620.g39b276d5d7ac-arm64.exe",
+        "date": "03.11.2026",
+        "size": 142633000
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.8.620.g39b276d5d7ac-x64.exe",
+        "date": "03.11.2026",
+        "size": 158250880
+      }
+    },
+    "linux": {
+      "amd64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-client_1.3.8.620.g39b276d5d7ac_amd64.deb",
+        "date": "09.11.2026",
+        "size": 181674710
+      }
+    }
+  },
+  "1.3.8.614": {
+    "fullversion": "1.3.8.614.g093ec6ce8b98",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.8.614.g093ec6ce8b98-arm64.tbz",
+        "date": "30.10.2026",
+        "size": 172671151
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.8.614.g093ec6ce8b98-x86_64.tbz",
+        "date": "30.10.2026",
+        "size": 190024535
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.8.614.g093ec6ce8b98-arm64.exe",
+        "date": "30.10.2026",
+        "size": 142609384
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.8.614.g093ec6ce8b98-x64.exe",
+        "date": "30.10.2026",
+        "size": 158251080
+      }
+    }
+  },
+  "1.3.7.2752": {
+    "fullversion": "1.3.7.2752.gb0ab39cc0f48",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.7.2752.gb0ab39cc0f48-arm64.tbz",
+        "date": "23.10.2026",
+        "size": 171109682
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.7.2752.gb0ab39cc0f48-x86_64.tbz",
+        "date": "23.10.2026",
+        "size": 188579653
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.7.2752.gb0ab39cc0f48-arm64.exe",
+        "date": "23.10.2026",
+        "size": 141942248
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.7.2752.gb0ab39cc0f48-x64.exe",
+        "date": "23.10.2026",
+        "size": 157627440
+      }
+    }
+  },
+  "1.3.6.1921": {
+    "fullversion": "1.3.6.1921.g7086c071a617",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.6.1921.g7086c071a617-arm64.tbz",
+        "date": "19.10.2026",
+        "size": 170965285
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.6.1921.g7086c071a617-x86_64.tbz",
+        "date": "19.10.2026",
+        "size": 188315339
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.6.1921.g7086c071a617-arm64.exe",
+        "date": "19.10.2026",
+        "size": 141607112
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.6.1921.g7086c071a617-x64.exe",
+        "date": "19.10.2026",
+        "size": 157180192
+      }
+    }
+  },
+  "1.3.6.1912": {
+    "fullversion": "1.3.6.1912.g625421345c47",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.6.1912.g625421345c47-arm64.tbz",
+        "date": "17.10.2026",
+        "size": 170928387
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.6.1912.g625421345c47-x86_64.tbz",
+        "date": "17.10.2026",
+        "size": 188344824
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.6.1912.g625421345c47-arm64.exe",
+        "date": "17.10.2026",
+        "size": 141666080
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.6.1912.g625421345c47-x64.exe",
+        "date": "17.10.2026",
+        "size": 157273784
+      }
+    }
+  },
+  "1.3.6.1909": {
+    "fullversion": "1.3.6.1909.g3205a47ec896",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.6.1909.g3205a47ec896-arm64.tbz",
+        "date": "16.10.2026",
+        "size": 171002795
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.6.1909.g3205a47ec896-x86_64.tbz",
+        "date": "16.10.2026",
+        "size": 188310925
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.6.1909.g3205a47ec896-arm64.exe",
+        "date": "16.10.2026",
+        "size": 141608056
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.6.1909.g3205a47ec896-x64.exe",
+        "date": "16.10.2026",
+        "size": 157376064
+      }
+    }
+  },
+  "1.3.5.3058": {
+    "fullversion": "1.3.5.3058.g5d40d5480152",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.5.3058.g5d40d5480152-arm64.tbz",
+        "date": "13.10.2026",
+        "size": 170752442
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.5.3058.g5d40d5480152-x86_64.tbz",
+        "date": "13.10.2026",
+        "size": 187950262
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.5.3058.g5d40d5480152-arm64.exe",
+        "date": "13.10.2026",
+        "size": 141488464
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.5.3058.g5d40d5480152-x64.exe",
+        "date": "13.10.2026",
+        "size": 157223776
+      }
+    }
+  },
+  "1.3.5.3056": {
+    "fullversion": "1.3.5.3056.g8c7b3445d371",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.5.3056.g8c7b3445d371-arm64.tbz",
+        "date": "12.10.2026",
+        "size": 170815039
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.5.3056.g8c7b3445d371-x86_64.tbz",
+        "date": "12.10.2026",
+        "size": 188247276
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.5.3056.g8c7b3445d371-arm64.exe",
+        "date": "12.10.2026",
+        "size": 141483032
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.5.3056.g8c7b3445d371-x64.exe",
+        "date": "12.10.2026",
+        "size": 157179008
+      }
+    }
+  },
+  "1.3.5.3054": {
+    "fullversion": "1.3.5.3054.g17ec2b421f51",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.5.3054.g17ec2b421f51-arm64.tbz",
+        "date": "11.10.2026",
+        "size": 170743793
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.5.3054.g17ec2b421f51-x86_64.tbz",
+        "date": "11.10.2026",
+        "size": 187635843
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.5.3054.g17ec2b421f51-arm64.exe",
+        "date": "11.10.2026",
+        "size": 142053064
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.5.3054.g17ec2b421f51-x64.exe",
+        "date": "11.10.2026",
+        "size": 157123032
+      }
+    }
+  },
+  "1.3.4.258": {
+    "fullversion": "1.3.4.258.gc60b10b0946a",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.4.258.gc60b10b0946a-arm64.tbz",
+        "date": "06.10.2026",
+        "size": 170671699
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.4.258.gc60b10b0946a-x86_64.tbz",
+        "date": "06.10.2026",
+        "size": 187701122
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.4.258.gc60b10b0946a-arm64.exe",
+        "date": "06.10.2026",
+        "size": 141743640
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.4.258.gc60b10b0946a-x64.exe",
+        "date": "06.10.2026",
+        "size": 156864632
+      }
+    },
+    "linux": {
+      "amd64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-client_1.3.4.258.gc60b10b0946a_amd64.deb",
+        "date": "12.10.2026",
+        "size": 179241028
+      }
+    }
+  },
+  "1.3.3.264": {
+    "fullversion": "1.3.3.264.gdaf3b824",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.3.264.gdaf3b824-arm64.tbz",
+        "date": "01.10.2026",
+        "size": 170288858
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.3.264.gdaf3b824-x86_64.tbz",
+        "date": "01.10.2026",
+        "size": 187096268
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.3.264.gdaf3b824-arm64.exe",
+        "date": "01.10.2026",
+        "size": 141495984
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.3.264.gdaf3b824-x64.exe",
+        "date": "01.10.2026",
+        "size": 156705256
+      }
+    }
+  },
+  "1.3.1.234": {
+    "fullversion": "1.3.1.234.g59d6bf59",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.1.234.g59d6bf59-arm64.tbz",
+        "date": "16.09.2026",
+        "size": 163051003
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.1.234.g59d6bf59-x86_64.tbz",
+        "date": "16.09.2026",
+        "size": 179116908
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.1.234.g59d6bf59-arm64.exe",
+        "date": "16.09.2026",
+        "size": 133608368
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.1.234.g59d6bf59-x64.exe",
+        "date": "16.09.2026",
+        "size": 148153000
+      }
+    }
+  },
+  "1.3.1.223": {
+    "fullversion": "1.3.1.223.g6311b0a4",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.1.223.g6311b0a4-arm64.tbz",
+        "date": "11.09.2026",
+        "size": 162977671
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.1.223.g6311b0a4-x86_64.tbz",
+        "date": "11.09.2026",
+        "size": 179056177
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.1.223.g6311b0a4-arm64.exe",
+        "date": "11.09.2026",
+        "size": 133601792
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.1.223.g6311b0a4-x64.exe",
+        "date": "11.09.2026",
+        "size": 148214376
+      }
+    }
+  },
+  "1.3.0.277": {
+    "fullversion": "1.3.0.277.g5441bb3e",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.0.277.g5441bb3e-arm64.tbz",
+        "date": "08.09.2026",
+        "size": 162935023
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.0.277.g5441bb3e-x86_64.tbz",
+        "date": "08.09.2026",
+        "size": 178865323
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.0.277.g5441bb3e-arm64.exe",
+        "date": "08.09.2026",
+        "size": 133329608
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.0.277.g5441bb3e-x64.exe",
+        "date": "08.09.2026",
+        "size": 147802264
+      }
+    }
+  },
+  "1.3.0.276": {
+    "fullversion": "1.3.0.276.gbf3c076f",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.0.276.gbf3c076f-arm64.tbz",
+        "date": "07.09.2026",
+        "size": 162747319
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.3.0.276.gbf3c076f-x86_64.tbz",
+        "date": "07.09.2026",
+        "size": 178856768
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.0.276.gbf3c076f-arm64.exe",
+        "date": "07.09.2026",
+        "size": 133332672
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.3.0.276.gbf3c076f-x64.exe",
+        "date": "07.09.2026",
+        "size": 147891288
+      }
+    }
+  },
+  "1.2.99.317": {
+    "fullversion": "1.2.99.317.g9bd8c54d",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.317.g9bd8c54d-arm64.tbz",
+        "date": "02.09.2026",
+        "size": 162550441
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.317.g9bd8c54d-x86_64.tbz",
+        "date": "02.09.2026",
+        "size": 178611715
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.317.g9bd8c54d-arm64.exe",
+        "date": "02.09.2026",
+        "size": 133157544
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.317.g9bd8c54d-x64.exe",
+        "date": "02.09.2026",
+        "size": 147662352
+      }
+    }
+  },
+  "1.2.99.316": {
+    "fullversion": "1.2.99.316.gd1a8ca77",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.316.gd1a8ca77-arm64.tbz",
+        "date": "02.09.2026",
+        "size": 162570386
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.316.gd1a8ca77-x86_64.tbz",
+        "date": "02.09.2026",
+        "size": 178666687
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.316.gd1a8ca77-arm64.exe",
+        "date": "02.09.2026",
+        "size": 133143888
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.316.gd1a8ca77-x64.exe",
+        "date": "02.09.2026",
+        "size": 147633864
+      }
+    }
+  },
+  "1.2.99.313": {
+    "fullversion": "1.2.99.313.g329c21e2",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.313.g329c21e2-arm64.tbz",
+        "date": "01.09.2026",
+        "size": 162557550
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.313.g329c21e2-x86_64.tbz",
+        "date": "01.09.2026",
+        "size": 178567360
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.313.g329c21e2-arm64.exe",
+        "date": "01.09.2026",
+        "size": 133153496
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.313.g329c21e2-x64.exe",
+        "date": "01.09.2026",
+        "size": 147706568
+      }
+    }
+  },
+  "1.2.99.310": {
+    "fullversion": "1.2.99.310.g6d74e61e",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.310.g6d74e61e-arm64.tbz",
+        "date": "31.08.2026",
+        "size": 162576486
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.310.g6d74e61e-x86_64.tbz",
+        "date": "31.08.2026",
+        "size": 178570905
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.310.g6d74e61e-arm64.exe",
+        "date": "31.08.2026",
+        "size": 133164336
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.310.g6d74e61e-x64.exe",
+        "date": "31.08.2026",
+        "size": 147702352
+      }
+    }
+  },
+  "1.2.99.304": {
+    "fullversion": "1.2.99.304.g4da62af9",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.304.g4da62af9-arm64.tbz",
+        "date": "29.08.2026",
+        "size": 162568043
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.304.g4da62af9-x86_64.tbz",
+        "date": "29.08.2026",
+        "size": 178728370
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.304.g4da62af9-arm64.exe",
+        "date": "29.08.2026",
+        "size": 133150216
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.304.g4da62af9-x64.exe",
+        "date": "29.08.2026",
+        "size": 147710344
+      }
+    }
+  },
+  "1.2.99.300": {
+    "fullversion": "1.2.99.300.g12e3ab3b",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.300.g12e3ab3b-arm64.tbz",
+        "date": "28.08.2026",
+        "size": 162578537
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.300.g12e3ab3b-x86_64.tbz",
+        "date": "28.08.2026",
+        "size": 178720478
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.300.g12e3ab3b-arm64.exe",
+        "date": "28.08.2026",
+        "size": 133174576
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.300.g12e3ab3b-x64.exe",
+        "date": "28.08.2026",
+        "size": 147738112
+      }
+    }
+  },
+  "1.2.99.298": {
+    "fullversion": "1.2.99.298.g2d8cec37",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.298.g2d8cec37-arm64.tbz",
+        "date": "28.08.2026",
+        "size": 162567203
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.298.g2d8cec37-x86_64.tbz",
+        "date": "28.08.2026",
+        "size": 178736407
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.298.g2d8cec37-arm64.exe",
+        "date": "28.08.2026",
+        "size": 133147304
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.298.g2d8cec37-x64.exe",
+        "date": "28.08.2026",
+        "size": 147733016
+      }
+    }
+  },
+  "1.2.99.296": {
+    "fullversion": "1.2.99.296.g75cd8de7",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.296.g75cd8de7-arm64.tbz",
+        "date": "28.08.2026",
+        "size": 162538905
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.99.296.g75cd8de7-x86_64.tbz",
+        "date": "28.08.2026",
+        "size": 178555103
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.296.g75cd8de7-arm64.exe",
+        "date": "28.08.2026",
+        "size": 133190840
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.99.296.g75cd8de7-x64.exe",
+        "date": "28.08.2026",
+        "size": 147714824
+      }
+    }
+  },
+  "1.2.98.301": {
+    "fullversion": "1.2.98.301.gfcaeba72",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.98.301.gfcaeba72-arm64.tbz",
+        "date": "24.08.2026",
+        "size": 163346213
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.98.301.gfcaeba72-x86_64.tbz",
+        "date": "24.08.2026",
+        "size": 179239596
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.98.301.gfcaeba72-arm64.exe",
+        "date": "24.08.2026",
+        "size": 133909576
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.98.301.gfcaeba72-x64.exe",
+        "date": "24.08.2026",
+        "size": 148504064
+      }
+    }
+  },
+  "1.2.98.300": {
+    "fullversion": "1.2.98.300.g50b881b8",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.98.300.g50b881b8-arm64.tbz",
+        "date": "24.08.2026",
+        "size": 163325349
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.98.300.g50b881b8-x86_64.tbz",
+        "date": "24.08.2026",
+        "size": 179268096
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.98.300.g50b881b8-arm64.exe",
+        "date": "24.08.2026",
+        "size": 133898880
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.98.300.g50b881b8-x64.exe",
+        "date": "24.08.2026",
+        "size": 148420040
+      }
+    }
+  },
+  "1.2.98.298": {
+    "fullversion": "1.2.98.298.g39c5fe25",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.98.298.g39c5fe25-arm64.tbz",
+        "date": "21.08.2026",
+        "size": 163308220
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.98.298.g39c5fe25-x86_64.tbz",
+        "date": "21.08.2026",
+        "size": 179107216
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.98.298.g39c5fe25-arm64.exe",
+        "date": "21.08.2026",
+        "size": 133898896
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.98.298.g39c5fe25-x64.exe",
+        "date": "21.08.2026",
+        "size": 148399504
+      }
+    }
+  },
+  "1.2.98.294": {
+    "fullversion": "1.2.98.294.g68abd8e0",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.98.294.g68abd8e0-arm64.tbz",
+        "date": "21.08.2026",
+        "size": 163333950
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.98.294.g68abd8e0-x86_64.tbz",
+        "date": "21.08.2026",
+        "size": 179399306
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.98.294.g68abd8e0-arm64.exe",
+        "date": "21.08.2026",
+        "size": 133906088
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.98.294.g68abd8e0-x64.exe",
+        "date": "21.08.2026",
+        "size": 148338776
+      }
+    }
+  },
+  "1.2.97.270": {
+    "fullversion": "1.2.97.270.ge94a76a2",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.97.270.ge94a76a2-arm64.tbz",
+        "date": "18.08.2026",
+        "size": 162904366
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.97.270.ge94a76a2-x86_64.tbz",
+        "date": "18.08.2026",
+        "size": 178813271
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.97.270.ge94a76a2-arm64.exe",
+        "date": "18.08.2026",
+        "size": 133595128
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.97.270.ge94a76a2-x64.exe",
+        "date": "18.08.2026",
+        "size": 148106472
+      }
+    }
+  },
+  "1.2.97.257": {
+    "fullversion": "1.2.97.257.g333c4d12",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.97.257.g333c4d12-arm64.tbz",
+        "date": "14.08.2026",
+        "size": 162909529
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.97.257.g333c4d12-x86_64.tbz",
+        "date": "14.08.2026",
+        "size": 179072914
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.97.257.g333c4d12-arm64.exe",
+        "date": "14.08.2026",
+        "size": 133607552
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.97.257.g333c4d12-x64.exe",
+        "date": "14.08.2026",
+        "size": 148092872
+      }
+    }
+  },
+  "1.2.96.518": {
+    "fullversion": "1.2.96.518.g366879e1",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.96.518.g366879e1-arm64.tbz",
+        "date": "11.08.2026",
+        "size": 162874432
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.96.518.g366879e1-x86_64.tbz",
+        "date": "11.08.2026",
+        "size": 178943861
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.96.518.g366879e1-arm64.exe",
+        "date": "11.08.2026",
+        "size": 133519992
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.96.518.g366879e1-x64.exe",
+        "date": "11.08.2026",
+        "size": 148033992
+      }
+    },
+    "linux": {
+      "amd64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-client_1.2.96.518.g366879e1_amd64.deb",
+        "date": "17.08.2026",
+        "size": 171650706
+      }
+    }
+  },
+  "1.2.96.515": {
+    "fullversion": "1.2.96.515.g52e8a4ce",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.96.515.g52e8a4ce-arm64.tbz",
+        "date": "10.08.2026",
+        "size": 162864999
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.96.515.g52e8a4ce-x86_64.tbz",
+        "date": "10.08.2026",
+        "size": 178622241
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.96.515.g52e8a4ce-arm64.exe",
+        "date": "10.08.2026",
+        "size": 133519960
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.96.515.g52e8a4ce-x64.exe",
+        "date": "10.08.2026",
+        "size": 148096080
+      }
+    }
+  },
+  "1.2.96.507": {
+    "fullversion": "1.2.96.507.gd1c8f7fe",
+    "mac": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.96.507.gd1c8f7fe-arm64.tbz",
+        "date": "07.08.2026",
+        "size": 162895428
+      },
+      "intel": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-autoupdate-1.2.96.507.gd1c8f7fe-x86_64.tbz",
+        "date": "07.08.2026",
+        "size": 178870523
+      }
+    },
+    "win": {
+      "arm64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.96.507.gd1c8f7fe-arm64.exe",
+        "date": "07.08.2026",
+        "size": 133593024
+      },
+      "x64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.96.507.gd1c8f7fe-x64.exe",
+        "date": "07.08.2026",
+        "size": 148187544
+      }
+    }
+  },
   "1.2.95.453": {
     "fullversion": "1.2.95.453.g0eeebbed",
     "mac": {
@@ -23,6 +1401,13 @@
         "url": "https://loadspot.amd64fox1.workers.dev/download/spotify_installer-1.2.95.453.g0eeebbed-x64.exe",
         "date": "05.08.2026",
         "size": 148071328
+      }
+    },
+    "linux": {
+      "amd64": {
+        "url": "https://loadspot.amd64fox1.workers.dev/download/spotify-client_1.2.95.453.g0eeebbed_amd64.deb",
+        "date": "07.08.2026",
+        "size": 171638972
       }
     }
   },
